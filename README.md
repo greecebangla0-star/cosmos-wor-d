@@ -1,2 +1,2 @@
-# cosmos-wor;d
+# cosmos-world
 otumatun
